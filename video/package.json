@@ -1,0 +1,23 @@
+{
+  "name": "ai-game-bridge-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Remotion explainer video: AI Game Bridge (Minecraft <-> Spider-Man)",
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render AIGameBridge out/ai-game-bridge.mp4",
+    "still": "remotion still AIGameBridge out/still.png"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.533",
+    "@remotion/fonts": "4.0.533",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.533",
+    "zod": "4.5.4"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.0",
+    "typescript": "5.8.3"
+  }
+}
